@@ -15,11 +15,11 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.64.1",
+    "@playwright/test": "1.65.1",
     "electron": "44.9.0",
     "electron-builder": "26.15.3",
-    "eslint": "10.13.0",
-    "globals": "17.13.0"
+    "eslint": "10.16.0",
+    "globals": "17.14.0"
   },
   "build": {
     "appId": "app.tandem.filemanager",
